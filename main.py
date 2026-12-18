@@ -1,11 +1,11 @@
 from fight import calculate_hit
 from read_from_file import read_data
 
-hero = read_data(r"data\heroes.txt")
-villain = read_data(r"data\villains.txt")
+hero = read_data("data/heroes.txt")
+villain = read_data("data/villains.txt")
 
-hero_weapon = read_data(r"data\weapons.txt")
-villain_weapon = read_data(r"data\Weapons.txt")
+hero_weapon = read_data("data/weapons.txt")
+villain_weapon = read_data("data/weapons.txt")
 
 print(hero)
 print(villain)
@@ -17,8 +17,9 @@ print(f"{hero} uses {hero_weapon} and hits with power {hero_hit}.")
 print(f"{villain} uses {villain_weapon} and hits with power {villain_hit}.")
 
 if hero_hit > villain_hit:
-    print(f"{hero}saves the day!")
+    print(f"{hero} saves the day!")
 elif villain_hit > hero_hit:
-    print(f"{villain}and the dark side wins!")
+    print(f"{villain} and the dark side wins!")
 else:
-    print("its a tie!")
+    print("It's a tie!")
+    
